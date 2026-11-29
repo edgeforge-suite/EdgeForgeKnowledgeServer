@@ -1,19 +1,15 @@
 # Security Policy
 
-This policy belongs to `edgeforge-suite/EdgeForgeKnowledgeServer`. Report
-suspected vulnerabilities through an available private route below. Publication
-operators must verify reporting routes under the
-[public-cutover requirements](docs/publication-preparation.md#remaining-maintainer-decisions);
-listing an address or form is not evidence of its operation.
-
 ## Reporting a vulnerability
+
+Use this repository's private GitHub
+[Report a vulnerability](https://github.com/edgeforge-suite/EdgeForgeKnowledgeServer/security/advisories/new)
+form (sign-in required). You can also email
+[security@edgeforgesuite.com](mailto:security@edgeforgesuite.com).
 
 - **Do not** open a public issue or pull request for an undisclosed
   vulnerability.
-- Use GitHub Private Vulnerability Reporting (PVR), **when available**:
-  <https://github.com/edgeforge-suite/EdgeForgeKnowledgeServer/security/advisories/new>.
-  Confirm that the destination opens a private report before submitting details.
-- The designated security email is **`security@edgeforgesuite.com`**.
+- Confirm that the GitHub destination opens a private report before submitting.
 - If neither route is available, request a private maintainer channel without
   including vulnerability details in a public issue or PR. Share reproduction
   material and sensitive details only through an available private route.
