@@ -1,12 +1,15 @@
 # EdgeForge Knowledge Server — Claude
 
-EdgeForge **Knowledge Server (KS / KA)** — a separate **local stdio MCP server**
+EdgeForge **Knowledge Server (KS)** — an optional **local stdio MCP server**
 for project-scoped document ingestion, **deterministic SQLite FTS5 / BM25**
 retrieval, evidence lookup, and **suggestion-only** manifest guidance. No LLM, no
 network transport, no auth — deterministic and evidence-first.
+Knowledge Assist (KA) is the opt-in Studio feature that uses KS.
 
 ## Start here
 
+- **Using or evaluating?** Follow the [Knowledge Server installation guide](README.md#installation)
+  to set up the local MCP process.
 - **Authoritative rules — read before changing anything:**
   [`CONTRIBUTING.md`](CONTRIBUTING.md)
 - **What KS is, the MCP tool vocabulary, and boundaries:** [`README.md`](README.md)
