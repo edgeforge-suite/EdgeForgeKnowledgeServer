@@ -1,21 +1,16 @@
 # EdgeForge Knowledge Server
 
-EdgeForge Knowledge Server is a separate local stdio MCP server for project-scoped document ingestion, retrieval, evidence lookup, and deterministic manifest suggestion guidance.
+Knowledge Server is the optional local search component for EdgeForge Studio.
+It indexes project documents and returns evidence and deterministic suggestions
+through a local stdio MCP server. A person reviews suggestions in Studio.
+Knowledge Server never writes the manifest or generates the application.
 
-It is intentionally:
+**Trying EdgeForge for the first time?** You can run the [Engine quickstart](https://github.com/edgeforge-suite/EdgeForge/blob/main/docs/quickstart.md)
+or follow the [illustrated Studio Guide](https://edgeforgesuite.com/guide/) with
+Knowledge Assist off. Neither exercise requires this server.
 
-- deterministic
-- local stdio only
-- project-scoped, with explicit cross-project reuse
-- evidence-first
-
-It is intentionally not:
-
-- an Engine MCP extension
-- a Studio UI implementation
-- a manifest writer
-- an LLM reasoning or generation service
-- a network/SSE or auth-enabled service
+- [Set up Knowledge Server locally](#local-setup) to work with project documents.
+- [Meet the Engine](https://github.com/edgeforge-suite/EdgeForge) or [explore the Suite website](https://edgeforgesuite.com/) for the full application-generation workflow.
 
 ## Status — v5 Source and Technical Acceptance
 
@@ -51,8 +46,7 @@ and [pairing guide](https://github.com/edgeforge-suite/EdgeForge/blob/e33869e6ba
 Later independent approval is recorded separately. The
 [November 10 results](https://github.com/edgeforge-suite/EdgeForge/blob/92d0de224d127525b3b3db1365cf931188ccfffb/docs/handover-evidence/v5-acceptance-2026-11-10.md)
 retain the preceding selection's scope.
-Tags and public Releases require separate maintainer authorization; a package
-version alone does not establish publication.
+The [Knowledge Server v5.0.0 Release](https://github.com/edgeforge-suite/EdgeForgeKnowledgeServer/releases/tag/v5.0.0) records the published revision and the later review.
 
 Important nuance:
 
@@ -88,10 +82,8 @@ require appropriate database/process boundaries. See the
 This is the `edgeforge-suite/EdgeForgeKnowledgeServer` repository.
 Apache-2.0, copyright Santosh Hommaradi and DCO 1.1 (no CLA) are
 applied in [LICENSE](LICENSE), [NOTICE](NOTICE) and [CONTRIBUTING](CONTRIBUTING.md).
-Public exposure requires maintainer authorization. The
-[publication requirements](docs/publication-preparation.md) distinguish email
-checks before exposure from PVR checks at public cutover. Technical acceptance
-does not authorize tags, Releases or public launch.
+For current reporting routes, see [SECURITY.md](SECURITY.md). The
+[publication checklist](docs/publication-preparation.md) documents the release process.
 
 References to pre-v5 commits, pull requests, issues and workflow runs point to the private development archive and may be inaccessible to public readers.
 
@@ -195,7 +187,7 @@ Start with the local docs index for onboarding and operational evidence:
 - [docs/architecture-overview.md](docs/architecture-overview.md) — short KS architecture and data-flow overview
 - [docs/module-guide.md](docs/module-guide.md) — package/module guide for contributors
 - [docs/handover-evidence/README.md](docs/handover-evidence/README.md) — enterprise handover evidence index
-- [docs/publication-preparation.md](docs/publication-preparation.md) — contributor preparation and remaining publication decisions
+- [docs/publication-preparation.md](docs/publication-preparation.md) — contributor guidance and publication history
 
 ## Supported Doc Types
 
