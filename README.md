@@ -9,7 +9,11 @@ Knowledge Server never writes the manifest or generates the application.
 or follow the [illustrated Studio Guide](https://edgeforgesuite.com/guide/) with
 Knowledge Assist off. Neither exercise requires this server.
 
-- [Set up Knowledge Server locally](#local-setup) to work with project documents.
+- **Use project documents in Studio.** Clone this repository beside your Studio
+  checkout as `EdgeForgeKnowledgeServer` and follow [Local Setup](#local-setup)
+  in that folder. Turn on Knowledge Assist in Step 1 for your project and open
+  the document workspace. Studio starts the server as needed.
+  For other MCP clients, see [MCP Server Launch](#mcp-server-launch).
 - [Meet the Engine](https://github.com/edgeforge-suite/EdgeForge) or [explore the Suite website](https://edgeforgesuite.com/) for the full application-generation workflow.
 
 ## Status — v5 Source and Technical Acceptance
