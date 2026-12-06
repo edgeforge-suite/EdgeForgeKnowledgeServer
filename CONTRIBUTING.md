@@ -89,6 +89,9 @@ assignment board. A Project board is optional and does not replace issue ownersh
    with the outcome; close it only when its work is complete. Delete completed
    branches only when they are no longer needed.
 
+If GitHub holds a workflow run for a fork PR, a maintainer can approve the run.
+The proposed changes still go through PR review.
+
 Recorded Claude/Codex review reports are review evidence, not formal GitHub
 approvals. Identify the actual reviewer and reviewed revision. When the maintainer
 also authored the PR, record their merge decision as a maintainer decision, not an
@@ -103,8 +106,7 @@ ordinary questions, feedback and the maintainer's service boundaries.
 
 The project repository is
 [`edgeforge-suite/EdgeForgeKnowledgeServer`](https://github.com/edgeforge-suite/EdgeForgeKnowledgeServer).
-Use its bug or feature issue template for non-security work when you have
-repository access. Search
+Use its bug or feature issue template for non-security work. Search
 existing issues and the relevant Suite backlog before proposing a duplicate.
 For a bug, include the commit/version, Python and OS, installed extras, expected
 and actual results, and a minimal synthetic reproduction. For a feature, explain
