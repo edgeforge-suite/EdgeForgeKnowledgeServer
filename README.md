@@ -106,7 +106,7 @@ service commitments.
 
 Start with the [documentation](docs/README.md). Use
 [project issues](https://github.com/edgeforge-suite/EdgeForgeKnowledgeServer/issues)
-for ordinary questions, bugs and suggestions when you have repository access.
+for ordinary questions, bugs and suggestions.
 See [CONTRIBUTING](CONTRIBUTING.md)
 for contributions and [SECURITY](SECURITY.md) for private vulnerability reporting.
 Share only synthetic examples and redacted diagnostics.
