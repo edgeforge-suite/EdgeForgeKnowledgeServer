@@ -4,6 +4,8 @@ This directory is the local documentation map for EdgeForge Knowledge Server
 (KS / KA). Start here when onboarding, reviewing enterprise handover evidence, or
 finding the module that owns a behavior.
 
+Some pre-v5 reviews and run records cite private development history; those links don't open for public readers. Use the [Suite roadmap](https://github.com/edgeforge-suite/EdgeForge/blob/main/docs/enterprise-readiness-roadmap.md) for current direction and this repository's [Issues](https://github.com/edgeforge-suite/EdgeForgeKnowledgeServer/issues) page to find or claim work.
+
 ## Start Here
 
 - [Architecture overview](architecture-overview.md) — what KS does, boundaries,
