@@ -16,8 +16,8 @@ EdgeForge suite version when it participates in a suite baseline.
 ## 5.0.0 — Source Changes
 
 - Set package and runtime versions to 5.0.0 in the
-  `edgeforge-suite/EdgeForgeKnowledgeServer` repository. This section collects
-  source changes, not a release date or proof that a tag or Release is published.
+  `edgeforge-suite/EdgeForgeKnowledgeServer` repository. The
+  [Knowledge Server v5.0.0 Release](https://github.com/edgeforge-suite/EdgeForgeKnowledgeServer/releases/tag/v5.0.0) was published on 23 November 2026 (US Central).
   Successor selected-source execution and justified reuse are recorded in the
   [November 14 results](https://github.com/edgeforge-suite/EdgeForge/blob/e33869e6ba595e280a4631dbf11e451fb33fe2a6/docs/handover-evidence/v5-dependency-acceptance-2026-11-14.md).
   Later independent approval is recorded separately.

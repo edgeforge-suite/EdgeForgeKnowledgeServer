@@ -2,6 +2,14 @@
 
 ## Current v5 Publication Guidance
 
+The [v5.0.0 Release](https://github.com/edgeforge-suite/EdgeForgeKnowledgeServer/releases/tag/v5.0.0) was published on
+23 November 2026 (US Central). It identifies the tagged source and the later
+independent review. For current reporting routes, see [SECURITY.md](../SECURITY.md).
+
+### Preparation record for v5.0.0
+
+The prerequisites and pending decisions below describe preparation before that release.
+
 Authority: maintainer-approved **EF-V5-RELEASE-SCOPE-RESET revision 3** and
 **EF-V5-RELEASE-PREP-KS-S1 revision 2** for the current version/documentation
 closeout. Earlier **EF-V5-SOURCE-PREP-KS-S1 revision 2** proof remains dated.
